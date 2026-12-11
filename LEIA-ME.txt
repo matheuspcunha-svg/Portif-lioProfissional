@@ -1,0 +1,33 @@
+PORTFÓLIO — MATHEUS PINHEIRO
+
+ARQUIVOS
+- index.html: estrutura e conteúdo do currículo.
+- style.css: aparência, cores, espaçamentos e responsividade.
+- imagens/: ilustrações vetoriais criadas para representar as atividades.
+- capturas/: capturas de tela geradas com Chromium nas larguras solicitadas.
+
+COMO ABRIR
+1. Extraia o ZIP.
+2. Abra a pasta no Visual Studio Code.
+3. Abra o arquivo index.html no navegador (ou use a extensão Live Server, se já estiver instalada).
+
+ANTES DE ENTREGAR
+1. Confirme com a secretaria/instrutor se a previsão de conclusão é dezembro de 2027.
+2. Substitua os campos de e-mail, LinkedIn e GitHub pelos seus contatos profissionais ou remova os que não utilizar.
+3. As três imagens atuais são ILUSTRAÇÕES, não capturas dos programas. Substitua-as por capturas reais do seu sistema, do diagrama/SQL e do Packet Tracer se você tiver esses registros.
+4. O avatar é um monograma com as iniciais MP, não uma fotografia.
+5. Se não possuir projetos pessoais, remova a seção correspondente ou mantenha-a apenas se o professor aceitar o espaço reservado.
+
+TESTES DE LARGURA
+As capturas foram geradas com Chromium nas larguras 1366 px, 768 px e 390 px. Foi verificada a largura do documento para identificar rolagem horizontal. Isso é um teste visual/técnico básico; confira também no navegador do seu computador e em dispositivos reais antes da entrega.
+
+ACESSIBILIDADE
+- Estrutura com header, nav, main, section e footer.
+- Link para pular diretamente ao conteúdo.
+- Navegação por links e foco visível pelo teclado.
+- Textos alternativos nas imagens.
+- Contraste de texto e fundo revisado visualmente.
+- Layout adaptável por media queries.
+
+TECNOLOGIAS
+Somente HTML5 e CSS3, sem Bootstrap ou frameworks.
